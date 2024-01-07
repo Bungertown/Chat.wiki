@@ -1,5 +1,22 @@
 Targets you can use for chat channels.
 
+## Config
+
+```hocon
+# Who receives messages through the channel:
+# Audiences in this list are union'd together.
+audience = [
+    # Audiences can be simply specified via strings:
+    # Send to all players on the server
+    "server",
+    # Or, for intersections:
+    {
+        # Send to all faction members in the same world
+        intersect: ["factionsuuid:faction", "world"],
+    },
+]
+```
+
 ## Builtin
 
 - `console`: Sends to the console.
