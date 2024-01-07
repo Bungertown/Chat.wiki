@@ -9,6 +9,10 @@ Targets you can use for chat channels.
 
 ## 3rd-Party
 
+### [ClansLite](https://www.spigotmc.org/resources/clanslite-1-20-4-support.97163/) (WIP)
+
+- `clanslite:clan`: Sends to all players in the same clan.
+
 ### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/) (WIP)
 
 - `factions:faction`: Sends to all players in the same faction.
