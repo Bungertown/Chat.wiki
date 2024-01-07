@@ -32,6 +32,10 @@ Targets you can use for chat channels.
 
 - `redprotect:region`: Sends to all players in the same region.
 
+### [SimpleClans](https://www.spigotmc.org/resources/simpleclans.71242/) (WIP)
+
+- `simpleclans:clan`: Sends to all players in the same clan.
+
 ### [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) (WIP)
 
 - `towny:town`: Sends to all players in the same town.
