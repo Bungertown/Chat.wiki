@@ -81,6 +81,10 @@ Targets you can use for chat channels.
 - `partyandfriendsextended:friend`: Sends to all players in the same faction.
 - `partyandfriendsextended:clan`: Sends to all players in the same clan.
 
+### [PartyChat](https://github.com/MajekDev/PartyChat) (WIP)
+
+- `partychat:party`: Sends to all players in the same party.
+
 ### [Quarters](https://hangar.papermc.io/Fruit/Quarters) (WIP)
 
 - `quarters:region`: Sends to all players in the same region.
