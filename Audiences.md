@@ -1,4 +1,4 @@
-Targets you can use for chat channels
+Targets you can use for chat channels.
 
 ## Builtin
 
@@ -16,6 +16,10 @@ Targets you can use for chat channels
 - `factions:alliance`: Sends to all players in factions allied with your faction.
 - `factions:truce`: Sends to all players in factions your faction has a truce with.
 
+### MarriageMaster (WIP)
+
+- `marriagemaster:married`: Sends to all players married to you.
+
 ### McMMO (WIP)
 
 - `mcmmo:party`: Sends to all players in the same party.
@@ -25,3 +29,7 @@ Targets you can use for chat channels
 - `towny:town`: Sends to all players in the same town.
 - `towny:nation`: Sends to all players in the same nation.
 - `towny:alliance`: Sends to all players in towns allied with your town.
+
+### WorldGuard (WIP)
+
+- `worldguard:region`: Sends to all players in the same region.
