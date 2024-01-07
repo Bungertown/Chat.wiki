@@ -24,6 +24,10 @@ Targets you can use for chat channels.
 
 - `mcmmo:party`: Sends to all players in the same party.
 
+### [Parties](https://hangar.papermc.io/AlessioDP/Parties) (WIP)
+
+- `parties:party`: Sends to all players in the same party.
+
 ### [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) (WIP)
 
 - `towny:town`: Sends to all players in the same town.
