@@ -44,6 +44,12 @@ Targets you can use for chat channels.
 
 - `parties:party`: Sends to all players in the same party.
 
+### [Party and Friends Extended](https://www.spigotmc.org/resources/party-and-friends-extended-for-spigot-supports-1-7-1-20-x.11633/) (WIP)
+
+- `partyandfriendsextended:party`: Sends to all players in the same party.
+- `partyandfriendsextended:friend`: Sends to all players in the same faction.
+- `partyandfriendsextended:clan`: Sends to all players in the same clan.
+
 ### [RedProtect](https://www.spigotmc.org/resources/redprotect-anti-grief-server-protection-region-management-1-7-1-19.15841/) (WIP)
 
 - `redprotect:region`: Sends to all players in the same region.
