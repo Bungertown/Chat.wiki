@@ -9,6 +9,11 @@ Targets you can use for chat channels.
 
 ## 3rd-Party
 
+### [AdvancedClans](https://www.spigotmc.org/resources/%E2%AD%90-advanced-clans-1-8-1-20-4-%E2%AD%90-gui-based-levels-individual-statistics-banks-and-much-more.72061/) (WIP)
+
+- `advancedclans:clan`: Sends to all players in the same clan.
+- `advancedclans:mod`: Sends to all players in the same clan with moderator rank.
+
 ### [ClansLite](https://www.spigotmc.org/resources/clanslite-1-20-4-support.97163/) (WIP)
 
 - `clanslite:clan`: Sends to all players in the same clan.
