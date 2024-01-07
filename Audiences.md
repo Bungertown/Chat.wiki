@@ -42,6 +42,12 @@ Targets you can use for chat channels.
 - `functionalclans:rank;n=4`: Sends to all players in the same clan with at least rank 4.
 - `functionalclans:alliance`: Sends to all players in clans allied with your clan.
 
+### [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/) (WIP)
+
+- `griefprevention:trusted`: Sends to all players trusted in your claims.
+- `griefprevention:access_trusted`: Sends to all players access-trusted in your claims.
+- `griefprevention:container_trusted`: Sends to all players container-trusted in your claims.
+
 ### [HuskTowns](https://www.spigotmc.org/resources/husktowns-1-16-1-20-towny-style-claims-customizable-easy-to-use-works-cross-server.92672/) (WIP)
 
 - `husktowns:town`: Sends to all players in the same town.
