@@ -57,6 +57,14 @@ Targets you can use for chat channels.
 
 - `mcmmo:party`: Sends to all players in the same party.
 
+### [Medieval Factions](https://www.spigotmc.org/resources/medieval-factions.79941/) (WIP)
+
+- `medievalfactions:faction`: Sends to all players in the same faction.
+- `medievalfactions:vassal`: Sends to all players in the same vassal.
+- `medievalfactions:fief`: Sends to all players in the same fief.
+- `medievalfactions:alliance`: Sends to all players in factions allied with your faction.
+- `medievalfactions:enemy`: Sends to all players in factions that are enemies of your faction.
+
 ### [Parties](https://hangar.papermc.io/AlessioDP/Parties) (WIP)
 
 - `parties:party`: Sends to all players in the same party.
