@@ -49,6 +49,12 @@ Targets you can use for chat channels.
 - `husktowns:alliance`: Sends to all players in towns allied with your town.
 - `husktowns:enemy`; Sends to all players in towns that are enemies of your town.
 
+### [Improved Factions](https://www.spigotmc.org/resources/improved-factions.95617/) (WIP)
+
+- `improvedfactions:faction`: Sends to all players in the same faction.
+- `improvedfactions:alliance`: Sends to all players in factions allied with your faction.
+- `improvedfactions:enemy`: Sends to all players in factions that are enemies of your faction.
+
 ### [MarriageMaster](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-20.19273/) (WIP)
 
 - `marriagemaster:married`: Sends to all players married to you.
