@@ -12,6 +12,8 @@ Targets you can use for chat channels.
 ### [ClansLite](https://www.spigotmc.org/resources/clanslite-1-20-4-support.97163/) (WIP)
 
 - `clanslite:clan`: Sends to all players in the same clan.
+- `clanslite:alliance`: Sends to all players in clans allied with your clan.
+- `clanslite:enemy`: Sends to all players in clans that are enemies with your clan.
 
 ### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/) (WIP)
 
@@ -19,6 +21,10 @@ Targets you can use for chat channels.
 - `factions:mod`: Sends to all players with mod status in the same faction.
 - `factions:alliance`: Sends to all players in factions allied with your faction.
 - `factions:truce`: Sends to all players in factions your faction has a truce with.
+
+## [FunctionalClans](https://www.spigotmc.org/resources/functionalclans-%E2%9E%A2-extensive-clan-system-1-12-1-20.108574/) (WIP)
+
+- `functionalclans:clan`: Sends to all players in the same clan.
 
 ### [MarriageMaster](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-20.19273/) (WIP)
 
