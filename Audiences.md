@@ -20,6 +20,12 @@ Targets you can use for chat channels.
 - `clanslite:alliance`: Sends to all players in clans allied with your clan.
 - `clanslite:enemy`: Sends to all players in clans that are enemies with your clan.
 
+### [ClansX](https://www.spigotmc.org/resources/clansx-the-best-clan-system-1-8-1-20-4.114316/) (WIP)
+
+- `clansx:clan`: Sends to all players in the same clan.
+- `clansx:alliance`: Sends to all players in clans allied with your clan.
+- `clansx:enemy`: Sends to all players in clans that are enemies with your clan.
+
 ### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/) (WIP)
 
 - `factions:faction`: Sends to all players in the same faction.
