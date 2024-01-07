@@ -35,6 +35,8 @@ Targets you can use for chat channels.
 ### [SimpleClans](https://www.spigotmc.org/resources/simpleclans.71242/) (WIP)
 
 - `simpleclans:clan`: Sends to all players in the same clan.
+- `simpleclans:alliance`: Sends to all players in clans allied with your clan.
+- `simpleclans:rival`: Sends to all players in clans rivaled with your clan.
 
 ### [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) (WIP)
 
