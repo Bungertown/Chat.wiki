@@ -36,12 +36,16 @@ Targets you can use for chat channels.
 ### [FunctionalClans](https://www.spigotmc.org/resources/functionalclans-%E2%9E%A2-extensive-clan-system-1-12-1-20.108574/) (WIP)
 
 - `functionalclans:clan`: Sends to all players in the same clan.
-- `functionalclans:rank1`: Sends to all players in the same clan with at least rank 1.
-- `functionalclans:rank2`: Sends to all players in the same clan with at least rank 2.
-- `functionalclans:rank3`: Sends to all players in the same clan with at least rank 3.
-- `functionalclans:rank4`: Sends to all players in the same clan with at least rank 4.
+- `functionalclans:rank;n=1`: Sends to all players in the same clan with at least rank 1.
+- `functionalclans:rank;n=2`: Sends to all players in the same clan with at least rank 2.
+- `functionalclans:rank;n=3`: Sends to all players in the same clan with at least rank 3.
+- `functionalclans:rank;n=4`: Sends to all players in the same clan with at least rank 4.
 - `functionalclans:alliance`: Sends to all players in clans allied with your clan.
 
+### [HuskTowns](https://www.spigotmc.org/resources/husktowns-1-16-1-20-towny-style-claims-customizable-easy-to-use-works-cross-server.92672/) (WIP)
+
+- `husktowns:town`: Sends to all players in the same town.
+- `husktowns:role;n=X`: Sends to all players in the same town with a role weight of at least X.
 
 ### [MarriageMaster](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-20.19273/) (WIP)
 
