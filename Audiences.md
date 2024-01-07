@@ -28,6 +28,10 @@ Targets you can use for chat channels.
 
 - `parties:party`: Sends to all players in the same party.
 
+### [RedProtect](https://www.spigotmc.org/resources/redprotect-anti-grief-server-protection-region-management-1-7-1-19.15841/) (WIP)
+
+- `redprotect:region`: Sends to all players in the same region.
+
 ### [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) (WIP)
 
 - `towny:town`: Sends to all players in the same town.
