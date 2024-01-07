@@ -77,6 +77,10 @@ Targets you can use for chat channels.
 - `towny:nation`: Sends to all players in the same nation.
 - `towny:alliance`: Sends to all players in towns allied with your town.
 
+### [UselessClan](https://hangar.papermc.io/778b/UselessClan) (WIP)
+
+- `uselessclan:clan`: Sends to all players in the same clan.
+
 ### [WorldGuard](https://dev.bukkit.org/projects/worldguard) (WIP)
 
 - `worldguard:region`: Sends to all players in the same region.
