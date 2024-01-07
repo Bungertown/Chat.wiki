@@ -45,7 +45,7 @@ Targets you can use for chat channels.
 ### [HuskTowns](https://www.spigotmc.org/resources/husktowns-1-16-1-20-towny-style-claims-customizable-easy-to-use-works-cross-server.92672/) (WIP)
 
 - `husktowns:town`: Sends to all players in the same town.
-- `husktowns:role;n=X`: Sends to all players in the same town with a role weight of at least X.
+- `husktowns:role;weight=X`: Sends to all players in the same town with a role weight of at least X.
 - `husktowns:alliance`: Sends to all players in towns allied with your town.
 - `husktowns:enemy`; Sends to all players in towns that are enemies of your town.
 
