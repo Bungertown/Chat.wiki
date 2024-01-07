@@ -9,27 +9,27 @@ Targets you can use for chat channels.
 
 ## 3rd-Party
 
-### FactionsUUID (WIP)
+### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/) (WIP)
 
 - `factions:faction`: Sends to all players in the same faction.
 - `factions:mod`: Sends to all players with mod status in the same faction.
 - `factions:alliance`: Sends to all players in factions allied with your faction.
 - `factions:truce`: Sends to all players in factions your faction has a truce with.
 
-### MarriageMaster (WIP)
+### [MarriageMaster](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-20.19273/) (WIP)
 
 - `marriagemaster:married`: Sends to all players married to you.
 
-### McMMO (WIP)
+### [McMMO](https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/) (WIP)
 
 - `mcmmo:party`: Sends to all players in the same party.
 
-### Towny (WIP)
+### [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) (WIP)
 
 - `towny:town`: Sends to all players in the same town.
 - `towny:nation`: Sends to all players in the same nation.
 - `towny:alliance`: Sends to all players in towns allied with your town.
 
-### WorldGuard (WIP)
+### [WorldGuard](https://dev.bukkit.org/projects/worldguard) (WIP)
 
 - `worldguard:region`: Sends to all players in the same region.
