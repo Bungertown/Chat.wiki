@@ -7,7 +7,7 @@ Targets you can use for chat channels.
 - `server`: Sends to all players on the same server.
 - `world`: Sends to all players on the same world.
 
-## 3rd-Party
+## 3rd-Party Integrations
 
 ### [AdvancedClans](https://www.spigotmc.org/resources/%E2%AD%90-advanced-clans-1-8-1-20-4-%E2%AD%90-gui-based-levels-individual-statistics-banks-and-much-more.72061/) (WIP)
 
