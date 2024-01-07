@@ -22,9 +22,15 @@ Targets you can use for chat channels.
 - `factions:alliance`: Sends to all players in factions allied with your faction.
 - `factions:truce`: Sends to all players in factions your faction has a truce with.
 
-## [FunctionalClans](https://www.spigotmc.org/resources/functionalclans-%E2%9E%A2-extensive-clan-system-1-12-1-20.108574/) (WIP)
+### [FunctionalClans](https://www.spigotmc.org/resources/functionalclans-%E2%9E%A2-extensive-clan-system-1-12-1-20.108574/) (WIP)
 
 - `functionalclans:clan`: Sends to all players in the same clan.
+- `functionalclans:rank1`: Sends to all players in the same clan with at least rank 1.
+- `functionalclans:rank2`: Sends to all players in the same clan with at least rank 2.
+- `functionalclans:rank3`: Sends to all players in the same clan with at least rank 3.
+- `functionalclans:rank4`: Sends to all players in the same clan with at least rank 4.
+- `functionalclans:alliance`: Sends to all players in clans allied with your clan.
+
 
 ### [MarriageMaster](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-20.19273/) (WIP)
 
