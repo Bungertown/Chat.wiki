@@ -14,6 +14,11 @@ audience = [
         # Send to all faction members in the same world
         intersect: ["factionsuuid:faction", "world"],
     },
+    # Add negations:
+    {
+        # Send to all faction members NOT in the same world
+        intersect: ["factionsuuid:faction", "!world"],
+    },
 ]
 ```
 
