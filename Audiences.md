@@ -46,6 +46,8 @@ Targets you can use for chat channels.
 
 - `husktowns:town`: Sends to all players in the same town.
 - `husktowns:role;n=X`: Sends to all players in the same town with a role weight of at least X.
+- `husktowns:alliance`: Sends to all players in towns allied with your town.
+- `husktowns:enemy`; Sends to all players in towns that are enemies of your town.
 
 ### [MarriageMaster](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-20.19273/) (WIP)
 
