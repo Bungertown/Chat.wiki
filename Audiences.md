@@ -47,6 +47,7 @@ Targets you can use for chat channels.
 - `griefprevention:trusted`: Sends to all players trusted in your claims.
 - `griefprevention:access_trusted`: Sends to all players access-trusted in your claims.
 - `griefprevention:container_trusted`: Sends to all players container-trusted in your claims.
+- `griefprevention:permission_trusted`: Sends to all players permission-trusted in your claims.
 
 ### [HuskTowns](https://www.spigotmc.org/resources/husktowns-1-16-1-20-towny-style-claims-customizable-easy-to-use-works-cross-server.92672/) (WIP)
 
