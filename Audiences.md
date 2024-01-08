@@ -128,7 +128,7 @@ audience = [
 - `simpleclans:alliance`: Sends to all players in clans allied with your clan.
 - `simpleclans:rival`: Sends to all players in clans rivaled with your clan.
 
-### [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/) (WIP)
+### [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/)
 
 - `towny:town`: Sends to all players in the same town.
 - `towny:nation`: Sends to all players in the same nation.
