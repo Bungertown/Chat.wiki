@@ -48,7 +48,7 @@ audience = [
 - `clansx:alliance`: Sends to all players in clans allied with your clan.
 - `clansx:enemy`: Sends to all players in clans that are enemies with your clan.
 
-### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/) (WIP)
+### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/)
 
 - `factionsuuid:faction`: Sends to all players in the same faction.
 - `factionsuuid:mod`: Sends to all players with mod status in the same faction.
@@ -88,7 +88,7 @@ audience = [
 
 - `marriagemaster:married`: Sends to all players married to you.
 
-### [McMMO](https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/) (WIP)
+### [McMMO](https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/)
 
 - `mcmmo:party`: Sends to all players in the same party.
 
