@@ -50,10 +50,10 @@ audience = [
 
 ### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/) (WIP)
 
-- `factions:faction`: Sends to all players in the same faction.
-- `factions:mod`: Sends to all players with mod status in the same faction.
-- `factions:alliance`: Sends to all players in factions allied with your faction.
-- `factions:truce`: Sends to all players in factions your faction has a truce with.
+- `factionsuuid:faction`: Sends to all players in the same faction.
+- `factionsuuid:mod`: Sends to all players with mod status in the same faction.
+- `factionsuuid:alliance`: Sends to all players in factions allied with your faction.
+- `factionsuuid:truce`: Sends to all players in factions your faction has a truce with.
 
 ### [FunctionalClans](https://www.spigotmc.org/resources/functionalclans-%E2%9E%A2-extensive-clan-system-1-12-1-20.108574/) (WIP)
 
