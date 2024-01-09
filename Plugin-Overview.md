@@ -20,7 +20,7 @@ The **Audience** describes who receives a message.
 - `factionsuuid:same_faction`: All players in the same faction as the sender.
 - `mcmmo:same_party`: All players in the same mcMMO party as the sender.
 
-## Requirements (Filtering out some of the "who")
+## Requirements (Filtering the "who")
 
 **Requirements** can be applied to the message sender OR the message receivers.
 
@@ -66,7 +66,7 @@ medium {
 }
 ```
 
-## Channels (All the above)
+## Channels (The "where" + all the above)
 
 **Channels** are made up of a few different parts:
 
@@ -128,3 +128,9 @@ medium {
   }
 }
 ```
+
+## What about "when" and "why"?
+
+**When** might be explored at a later date, but for the time being cron jobs can cover this functionality.
+
+**Why** is decided by you. Why do you want to use this plugin?
