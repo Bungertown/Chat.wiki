@@ -1,25 +1,27 @@
 Targets you can use for chat channels.
 
-## Config
+## How they work
 
+The `audience` field in a channel config decides who receives messages through a channel.
+
+They can be simple:
 ```hocon
-# Who receives messages through the channel:
-# Audiences in this list are union'd together.
-audience = [
-    # Audiences can be simply specified via strings:
-    # Send to all players on the server
-    "server",
-    # Or, for intersections:
-    {
-        # Send to all faction members in the same world
-        intersect: ["factionsuuid:faction", "world"],
-    },
-    # Add negations:
-    {
-        # Send to all faction members NOT in the same world
-        intersect: ["factionsuuid:faction", "!world"],
-    },
-]
+# Send to all players on the server, and console.
+audience = "server"
+```
+
+Or complex:
+```hocon
+# Send to all factionless players who are in an mcMMO party, not in the same world.
+audience = "factionsuuid:factionless & mcmmo:party - world"
+```
+
+### EBNF grammar
+
+```ebnf
+item     = single, [set type, item]
+set type = "&" | "|" | "-"
+single   = "namespace:key"
 ```
 
 ## Builtin
@@ -50,6 +52,7 @@ audience = [
 
 ### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/)
 
+- `factionsuuid:factionless`: Sends to all players not in a faction.
 - `factionsuuid:faction`: Sends to all players in the same faction.
 - `factionsuuid:mod`: Sends to all players with mod status in the same faction.
 - `factionsuuid:alliance`: Sends to all players in factions allied with your faction.
