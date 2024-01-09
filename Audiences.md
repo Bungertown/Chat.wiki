@@ -54,6 +54,7 @@ operation = "&" | "|" | "~" ;
 ### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/)
 
 - `factionsuuid:no_faction`: Sends to all players not in a faction.
+- `factionsuuid:any_faction`: Sends to all players who are in any faction.
 - `factionsuuid:same_faction`: Sends to all players in the same faction.
 - `factionsuuid:same_faction_mod`: Sends to all players with mod status in the same faction.
 - `factionsuuid:allied_faction`: Sends to all players in factions allied with your faction.
