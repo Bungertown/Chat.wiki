@@ -1,1 +1,1 @@
-Welcome to the Chat wiki!
+Welcome to the BungerChat wiki!
