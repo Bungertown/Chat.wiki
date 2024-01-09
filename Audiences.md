@@ -53,11 +53,11 @@ operation = "&" | "|" | "~" ;
 
 ### [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/)
 
-- `factionsuuid:factionless`: Sends to all players not in a faction.
-- `factionsuuid:faction`: Sends to all players in the same faction.
-- `factionsuuid:mod`: Sends to all players with mod status in the same faction.
-- `factionsuuid:alliance`: Sends to all players in factions allied with your faction.
-- `factionsuuid:truce`: Sends to all players in factions your faction has a truce with.
+- `factionsuuid:no_faction`: Sends to all players not in a faction.
+- `factionsuuid:same_faction`: Sends to all players in the same faction.
+- `factionsuuid:same_faction_mod`: Sends to all players with mod status in the same faction.
+- `factionsuuid:allied_faction`: Sends to all players in factions allied with your faction.
+- `factionsuuid:truced_faction`: Sends to all players in factions your faction has a truce with.
 
 ### [FunctionalClans](https://www.spigotmc.org/resources/functionalclans-%E2%9E%A2-extensive-clan-system-1-12-1-20.108574/) (WIP)
 
