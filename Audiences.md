@@ -19,11 +19,12 @@ audience = "factionsuuid:factionless & mcmmo:party ~ world"
 ### EBNF grammar
 
 ```ebnf
-(* whitespace is ignored *)
-     item = single, [ operation, item ]
-          | "(", item, ")"  ;
-operation = "&" | "|" | "~" ;
-   single = "namespace:key" ;
+; ignore whitespace
+     <item> ::= <key> | <key> <operation> <item> | "(" <item> ")"
+<operation> ::= "&" | "|" | "~"
+      <key> ::= (<text> ":")? <text>
+   <text>   ::= <alphanum>+
+ <alphanum> ::= [a-z] | [0-9] | "." | "_"
 ```
 
 ## Builtin
