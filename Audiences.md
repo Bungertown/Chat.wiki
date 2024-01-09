@@ -23,7 +23,7 @@ audience = "factionsuuid:factionless & mcmmo:party ~ world"
      <item> ::= <key> | <key> <operation> <item> | "(" <item> ")"
 <operation> ::= "&" | "|" | "~"
       <key> ::= (<text> ":")? <text>
-   <text>   ::= <alphanum>+
+     <text> ::= <alphanum>+
  <alphanum> ::= [a-z] | [0-9] | "." | "_"
 ```
 
