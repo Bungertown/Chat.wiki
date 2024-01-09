@@ -13,14 +13,14 @@ audience = "server"
 Or complex:
 ```hocon
 # Send to all factionless players who are in an mcMMO party, not in the same world.
-audience = "factionsuuid:factionless & mcmmo:party - world"
+audience = "factionsuuid:factionless & mcmmo:party ~ world"
 ```
 
 ### EBNF grammar
 
 ```ebnf
 item     = single, [set type, item]
-set type = "&" | "|" | "-"
+set type = "&" | "|" | "~"
 single   = "namespace:key"
 ```
 
