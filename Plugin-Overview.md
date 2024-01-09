@@ -72,10 +72,10 @@ medium {
 
 - The name of the channel, such as `Global`.
 - The command aliases used to access the channel, such as `/#g` or `/#global`
-- The target [Audience](#audiences), such as `server`.
-- The [Requirements](#requirements) to send or receive in a channel, such as `close;blocks=100`.
-- The default [Medium](#mediums) to format and deliver messages through.
-- The configured [Mediums](#mediums) that are available to format and deliver messages through.
+- The target [Audience](#audiences-the-who), such as `server`.
+- The [Requirements](#requirements-filtering-the-who) to send or receive in a channel, such as `close;blocks=100`.
+- The default [Medium](#mediums-the-how) to format and deliver messages through.
+- The configured [Mediums](#mediums-the-how) that are available to format and deliver messages through.
 
 ### Example
 
