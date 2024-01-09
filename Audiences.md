@@ -26,7 +26,7 @@ audience = [
 
 - `console`: Sends to the console.
 - `proxy`: Sends to all players on the same proxy (Velocity only).
-- `server`: Sends to all players on the same server.
+- `server`: Sends to all players on the same server, including console.
 - `world`: Sends to all players on the same world.
 
 ## 3rd-Party Integrations
