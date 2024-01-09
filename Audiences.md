@@ -135,9 +135,9 @@ operation = "&" | "|" | "~" ;
 ### [Towny](https://www.spigotmc.org/resources/towny-advanced.72694/)
 
 - `towny:townless`: Sends to all players without a town.
-- `towny:town`: Sends to all players in the same town.
 - `towny:nationless`: Sends to all players without a nation (regardless if they're in a town).
-- `towny:nation`: Sends to all players in the same nation.
+- `towny:same_town`: Sends to all players in the same town.
+- `towny:same_nation`: Sends to all players in the same nation.
 - `towny:alliance`: Sends to all players in towns allied with your town.
 
 ### [UselessClan](https://hangar.papermc.io/778b/UselessClan) (WIP)
