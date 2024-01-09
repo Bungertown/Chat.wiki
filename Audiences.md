@@ -20,7 +20,8 @@ audience = "factionsuuid:factionless & mcmmo:party ~ world"
 
 ```ebnf
 (* whitespace is ignored *)
-     item = single, [ operation, item ] ;
+     item = single, [ operation, item ]
+          | "(", item, ")"  ;
 operation = "&" | "|" | "~" ;
    single = "namespace:key" ;
 ```
