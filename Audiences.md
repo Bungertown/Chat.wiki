@@ -20,7 +20,7 @@ audience = "factionsuuid:factionless & mcmmo:party ~ world"
 
 ```ebnf
 ; ignore whitespace
-     <item> ::= <key> | <key> <operation> <item> | "(" <item> ")"
+     <item> ::= <key> | <item> <operation> <item> | "(" <item> ")"
 <operation> ::= "&" | "|" | "~"
       <key> ::= (<text> ":")? <text>
      <text> ::= <alphanum>+
