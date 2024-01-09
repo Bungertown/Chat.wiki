@@ -19,6 +19,7 @@ audience = "factionsuuid:factionless & mcmmo:party ~ world"
 ### EBNF grammar
 
 ```ebnf
+(* whitespace is ignored *)
 item     = single, [set type, item]
 set type = "&" | "|" | "~"
 single   = "namespace:key"
