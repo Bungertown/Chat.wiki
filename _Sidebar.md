@@ -8,7 +8,7 @@
 
 - [**Overview**](https://github.com/Bungertown/Chat/wiki/Plugin-Overview)
 - [**Audiences**](https://github.com/Bungertown/Chat/wiki/Audiences)
-- [**Mediums**](https://github.com/Bungertown/Chat/wiki/Requirements)
+- [**Requirements**](https://github.com/Bungertown/Chat/wiki/Requirements)
 
 ---
 
